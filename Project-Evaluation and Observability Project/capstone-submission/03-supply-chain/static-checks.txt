@@ -1,0 +1,25 @@
+=== mypy ===
+supply_chain_risk\coordinator.py:99: error: Name "Claim" is not defined  [name-defined]
+Found 1 error in 1 file (checked 8 source files)
+=== ruff ===
+F821 Undefined name `Claim`
+   --> supply_chain_risk\coordinator.py:99:33
+    |
+ 98 |     # Collect successful claims
+ 99 |     all_successful_claims: list[Claim] = []
+    |                                 ^^^^^
+100 |     surviving_metric_ids: set[str] = set()
+    |
+
+E501 Line too long (101 > 100)
+   --> supply_chain_risk\readers.py:145:101
+    |
+143 |                 attempted=f"read all {len(rows)} rows from {path}",
+144 |                 partial_results=partial_claims,
+145 |                 alternatives=["increase timeout threshold", "retry with streaming batch processing"],
+    |                                                                                                     ^
+146 |             ),
+147 |         )
+    |
+
+Found 2 errors.

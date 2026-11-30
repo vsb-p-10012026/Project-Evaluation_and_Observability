@@ -1,0 +1,15 @@
+=== mypy ===
+Success: no issues found in 11 source files
+=== ruff ===
+RUF003 Comment contains ambiguous `×` (MULTIPLICATION SIGN). Did you mean `x` (LATIN SMALL LETTER X)?
+   --> policy_extractor\routing.py:145:52
+    |
+143 |     #
+144 |     #    ⚠ Use `max(1, math.ceil(...))` — NOT `round()` or `int()`. With `int()`,
+145 |     #    a small stratum like "2 umbrella policies × 20%" becomes int(0.4) = 0
+    |                                                    ^
+146 |     #    and the stratum disappears from the drift-detection sample. Umbrella drift
+147 |     #    then goes undetected, defeating the purpose of stratification.
+    |
+
+Found 1 error.

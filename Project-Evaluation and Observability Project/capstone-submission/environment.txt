@@ -1,0 +1,6 @@
+Python 3.12.10
+MINGW64_NT-10.0-26300 DESKTOP-PF3AD40 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+OS Name:                       Microsoft Windows 11 Home Single Language
+OS Version:                    10.0.26300 N/A Build 26300
+System Type:                   x64-based PC
+Venv setup: created per-project .venv and installed editable package + dev tools via .venv/Scripts/pip install -e '.[dev]'

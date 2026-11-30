@@ -1,0 +1,59 @@
+2026-11-30 01:36:31,658 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:36:39,672 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:36:39,673 INFO review_disagreement policy_id=POL-2025-001 fields=['deductible', 'coverage_limit']
+2026-11-30 01:36:44,249 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:36:50,788 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:36:50,790 INFO review_disagreement policy_id=POL-2025-002 fields=['deductible', 'coverage_limit']
+2026-11-30 01:36:56,336 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:03,559 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:03,560 INFO review_disagreement policy_id=POL-2025-003 fields=['coverage_limit']
+2026-11-30 01:37:08,118 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:17,077 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:17,078 INFO review_disagreement policy_id=POL-2025-004 fields=['deductible', 'coverage_limit', 'exclusions']
+2026-11-30 01:37:21,539 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:30,238 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:30,240 INFO review_disagreement policy_id=POL-2025-005 fields=['deductible', 'endorsements']
+2026-11-30 01:37:34,856 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:41,793 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:41,794 INFO review_disagreement policy_id=POL-2025-006 fields=['deductible']
+2026-11-30 01:37:45,951 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:51,854 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:37:51,856 INFO review_disagreement policy_id=POL-2025-007 fields=['deductible']
+2026-11-30 01:37:56,211 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:38:01,393 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:38:01,396 INFO review_disagreement policy_id=POL-2025-008 fields=['policy_type']
+2026-11-30 01:38:05,565 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:38:05,566 INFO validation_failed
+2026-11-30 01:38:10,646 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:38:10,648 INFO validation_failed
+2026-11-30 01:38:15,334 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:38:20,926 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 200 OK"
+2026-11-30 01:38:20,927 INFO review_disagreement policy_id=POL-2025-010 fields=['premium_amount']
+{
+  "decisions_written": 9,
+  "auto_approve": 0,
+  "human_review": 9,
+  "spot_check": 0,
+  "escalations": 1,
+  "pattern_summary": {
+    "endorsements_absent": {
+      "count": 1,
+      "policies": [
+        "POL-2025-009"
+      ],
+      "categories": [
+        "missing_source"
+      ]
+    },
+    "premium_does_not_match_components": {
+      "count": 1,
+      "policies": [
+        "POL-2025-010"
+      ],
+      "categories": [
+        "consistency"
+      ]
+    }
+  },
+  "output_path": "C:\\Users\\COSMOS\\Desktop\\Project-Evaluation and Observability\\Project-Evaluation and Observability Project\\capstone-submission\\01-policy-pipeline\\routing_decisions.json"
+}

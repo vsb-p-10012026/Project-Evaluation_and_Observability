@@ -1,0 +1,32 @@
+2026-11-30 00:53:06,181 INFO HTTP Request: POST https://claude.vocareum.com/v1/messages "HTTP/1.1 400 Bad Request"
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\.venv\Scripts\policy-extractor.exe\__main__.py", line 7, in <module>
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\policy_extractor\__main__.py", line 82, in main
+    return _cmd_pipeline(args)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\policy_extractor\__main__.py", line 144, in _cmd_pipeline
+    outcome = extract_with_retry(
+              ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\policy_extractor\retry.py", line 48, in extract_with_retry
+    response = client.create(
+               ^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\policy_extractor\client.py", line 27, in create
+    result: Message = self._client.messages.create(**kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\.venv\Lib\site-packages\anthropic\_utils\_utils.py", line 294, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\.venv\Lib\site-packages\anthropic\resources\messages\messages.py", line 1264, in create
+    return self._post(
+           ^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\.venv\Lib\site-packages\anthropic\_base_client.py", line 1696, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\.venv\Lib\site-packages\anthropic\_base_client.py", line 1247, in request
+    return self._request(cast_to, options, stream=stream, stream_cls=stream_cls)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\COSMOS\Desktop\Project-Evaluation and Observability\Build a Validated, Routed Insurance Policy Extraction Pipeline\04-hitl-routing\solution\.venv\Lib\site-packages\anthropic\_base_client.py", line 1350, in _request
+    raise self._make_status_error_from_response(response) from None
+anthropic.BadRequestError: Error code: 400 - {'error': {'code': None, 'message': "Model 'claude-haiku-4-5' is not available for your organization. The model may not be configured or enabled. Please contact your administrator.", 'param': None, 'type': 'invalid_request_error'}}

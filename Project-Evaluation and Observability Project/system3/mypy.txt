@@ -1,0 +1,2 @@
+supply_chain_risk\coordinator.py:99: error: Name "Claim" is not defined  [name-defined]
+Found 1 error in 1 file (checked 8 source files)
