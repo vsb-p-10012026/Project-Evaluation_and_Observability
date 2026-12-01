@@ -24,11 +24,11 @@
   {
     "confidence_summary": {
       "coverage_limit": 0.9,
-      "deductible": 0.85,
+      "deductible": 0.75,
       "endorsements": 0.95,
-      "exclusions": 0.99,
-      "policy_type": 0.99,
-      "premium_amount": 0.99
+      "exclusions": 1.0,
+      "policy_type": 1.0,
+      "premium_amount": 1.0
     },
     "decision": "human_review",
     "fields_below_threshold": [
@@ -147,16 +147,14 @@
     "integration_failures": [],
     "policy_id": "POL-2025-007",
     "policy_type": "umbrella",
-    "reason": "fields_below_threshold=['deductible']; reviewer_disagreement=['deductible']; integration_failure=[]",
-    "reviewer_disagreements": [
-      "deductible"
-    ]
+    "reason": "fields_below_threshold=['deductible']; reviewer_disagreement=[]; integration_failure=[]",
+    "reviewer_disagreements": []
   },
   {
     "confidence_summary": {
       "coverage_limit": 0.95,
       "deductible": 0.99,
-      "endorsements": 0.92,
+      "endorsements": 0.9,
       "exclusions": 0.99,
       "policy_type": 0.99,
       "premium_amount": 0.99

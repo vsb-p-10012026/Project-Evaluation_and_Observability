@@ -1,3 +1,4 @@
+pwd: /c/Users/COSMOS/Desktop/Project-Evaluation and Observability/Build a Resilient Mortgage Document Extraction System/04-validate-mathematical-consistency/solution
 === mypy ===
 Success: no issues found in 11 source files
 === ruff ===
