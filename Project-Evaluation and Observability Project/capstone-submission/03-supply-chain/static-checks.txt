@@ -1,6 +1,5 @@
 pwd: /c/Users/COSMOS/Desktop/Project-Evaluation and Observability/Investigate Supply Chain Risk with Multi-Source Synthesis/03-resilient-coordinator/solution
 === mypy ===
-supply_chain_risk\coordinator.py:18: error: Module "supply_chain_risk.readers" does not explicitly export attribute "Claim"  [attr-defined]
-Found 1 error in 1 file (checked 8 source files)
+Success: no issues found in 8 source files
 === ruff ===
 All checks passed!
